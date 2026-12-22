@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=db1acbd711c9c4845963d1e6e41c398f948f386323d73e0859927c89d474cd2d -->
+<!-- phil-dev source-sha256=8a78ba35a6b8b394b90c15a21efbfc8221cbd6ce807ca8a8c52d3cb29f55b041 -->
 # phil/timeline-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/timeline-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/timeline-bundle)
 
 **Raconter une histoire en dates : des lignes du temps d'ères et de fils parallèles, aux dates floues comme « 18XX ».**
 
@@ -82,7 +84,7 @@ $store->save('career', new Entry('thesis', 'A thesis on timelines', FuzzyDate::p
 ## Prérequis
 
 PHP 8.5 ou une version plus récente avec `ext-intl`, `ext-mbstring` et `ext-uri`, et Symfony 8.2 ou une version plus
-récente. Twig 3.31 ou plus récent pour les gabarits ; Doctrine DBAL 4 pour le magasin `doctrine`, et Doctrine ORM 3
+récente. Twig 3.32.1 ou plus récent pour les gabarits ; Doctrine DBAL 4 pour le magasin `doctrine`, et Doctrine ORM 3
 pour ajouter sa table au schéma que génère l'ORM.
 
 ## Contribuer

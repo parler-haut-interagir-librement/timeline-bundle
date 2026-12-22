@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=d748d804dd23c79cd450c9b86d5d50b69f199ad6ab9691d3a1913ca66e516f26 -->
+<!-- phil-dev source-sha256=2fac8f204ca30e928c0407439c0c47fcd560ec741e75a352aa80ffaec498b3ac -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/timeline-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-22
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
 
 ## 0.1.0-alpha - 2026-12-11
 

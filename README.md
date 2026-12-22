@@ -1,5 +1,7 @@
 # phil/timeline-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/timeline-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/timeline-bundle)
+
 **Tell a story in dates: timelines of eras and parallel threads, with dates as loose as "c. 1820" or "18XX".**
 
 phil/timeline-bundle puts dated entries in order and shows them as a timeline: a career, the history of a project, a
@@ -79,7 +81,7 @@ $store->save('career', new Entry('thesis', 'A thesis on timelines', FuzzyDate::p
 
 ## Requirements
 
-PHP 8.5 or later with `ext-intl`, `ext-mbstring` and `ext-uri`, and Symfony 8.2 or later. Twig 3.31 or later for the
+PHP 8.5 or later with `ext-intl`, `ext-mbstring` and `ext-uri`, and Symfony 8.2 or later. Twig 3.32.1 or later for the
 templates; Doctrine DBAL 4 for the store `doctrine`, and Doctrine ORM 3 to add its table to the schema the ORM
 generates.
 
