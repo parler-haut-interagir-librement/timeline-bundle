@@ -6,6 +6,15 @@ All notable changes to `phil/timeline-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.0-alpha - 2026-12-26
+
+### Changed
+
+- **Break.** A timeline is marked `data-slot="timeline"`, `timeline-item`, `timeline-date` and `timeline-content`,
+  without the classes `isTimeline…`, which `phil/ux-css` 0.9 no longer has. The styles of a site that read these classes
+  read the `data-slot` instead.
+- Suggests `phil/ux-css`, and refuses it before 0.9 when installed.
+
 ## 0.1.1-alpha - 2026-12-22
 
 ### Security
